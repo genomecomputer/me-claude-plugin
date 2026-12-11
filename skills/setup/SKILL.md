@@ -12,9 +12,9 @@ tokens or codes in conversation, and never change account flags or access assign
 
 Inspect the tools exposed by this plugin's configured server. If unavailable,
 guide the user to connect or refresh this plugin, then retry. Use only this
-plugin's configured server. Do not fetch private context or save synthetic
-context merely to test the connection. Tool availability is not proof of genetic
-data access. Follow the actual tool schema and report any access error honestly.
+plugin's configured server. Verify the connection through authenticated tool
+discovery. Tool availability is not proof of genetic data access. Follow the
+actual tool schema and report any access error honestly.
 
 Once authenticated tool discovery succeeds, confirm the connection briefly.
 Return them to Me's onboarding page to verify the connection and get the import
