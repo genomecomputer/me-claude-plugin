@@ -2,7 +2,7 @@
 
 Copyright 2026 Genetic Superintelligence Company. All rights reserved.
 
-The artwork in `icon.png` is excluded from the Apache License that applies to
+The ME logo artwork is excluded from the Apache License that applies to
 the other plugin files.
 
 Permission is granted to reproduce and display this artwork as part of the
