@@ -1,9 +1,9 @@
 ---
 name: setup
-description: Connect the official ME✦ MCP, confirm a requested connection check, and verify available tools.
+description: Connect the official Me MCP with an independent Me account and verify available tools.
 ---
 
-Set up the official hosted ME✦ MCP at https://mcp.hey.me.
+Set up the official hosted Me MCP at https://mcp.hey.me.
 Keep setup brief and practical.
 
 Use the host's normal plugin connection and OAuth flow. The user signs into
@@ -16,17 +16,16 @@ plugin's configured server. Verify the connection through authenticated tool
 discovery. Tool availability is not proof of genetic data access. Follow the
 actual tool schema and report any access error honestly.
 
-When the user's request includes `verify_me_connection` and a `check_id`, call
-verify_me_connection with that exact check_id. Tool discovery alone does not
-complete this requested check. Do not invent or replace the ID. If the tool is
-unavailable, help the user connect or refresh ME✦ and retry the same check.
-Only after successful verification, reply in one short sentence directing the
-user back to ME✦. Do not list setup steps or start a memory sync.
+If the user's prompt supplies verify_me_connection with a check_id, call
+verify_me_connection with that exact check_id. After successful verification,
+reply in one short sentence directing the user back to ME✦, without listing
+setup steps or starting a memory sync.
 
-For setup without a check_id, confirm successful authenticated tool discovery
-briefly and direct the user back to ME✦ onboarding for its next step. Keep setup
-separate from context import. Installing the plugin does not start an import.
-Continue a pending personal question when the user requests it.
+Without a check_id, confirm successful authenticated tool discovery briefly.
+Return them to Me's onboarding page to verify the connection and get the import
+prompt. Keep connection setup separate from context import. Do not start an
+import simply because the plugin was installed. Continue a pending personal
+question only when the user explicitly asks for it.
 
 Installation does not import context, grant genetic access, or subscribe the
 user to updates. Never claim those actions happened without a successful,
