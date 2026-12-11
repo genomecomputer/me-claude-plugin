@@ -7,9 +7,8 @@ Set up the official hosted Me MCP at https://mcp.hey.me.
 Keep setup brief and practical.
 
 Use the host's normal plugin connection and OAuth flow. The user signs into
-a ME✦ account and approves the requested permissions. Context setup is available
-before the ME✦ invitation. Never request passwords, tokens or codes in conversation,
-and never change account flags or access assignments.
+a ME✦ account and approves the requested permissions. Never request passwords,
+tokens or codes in conversation, and never change account flags or access assignments.
 
 Inspect the tools exposed by this plugin's configured server. If unavailable,
 guide the user to connect or refresh this plugin, then retry. Use only this
