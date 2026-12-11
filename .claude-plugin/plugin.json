@@ -1,0 +1,18 @@
+{
+  "name": "hey-me",
+  "displayName": "ME✦",
+  "version": "0.1.0",
+  "description": "Your own personal model",
+  "author": {
+    "name": "Genetic Superintelligence Company",
+    "url": "https://hey.me"
+  },
+  "homepage": "https://hey.me",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://hey.me/blog/how-we-build-your-model",
+  "supportUrl": "https://hey.me/support",
+  "privacyPolicyUrl": "https://hey.me/privacy",
+  "termsOfServiceUrl": "https://hey.me/terms",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/genomecomputer/me-claude-plugin"
+}
