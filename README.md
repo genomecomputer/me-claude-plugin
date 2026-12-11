@@ -8,24 +8,17 @@ Connecting ME✦ gives Claude a deeper understanding of you, making its answers 
 
 ![ME icon](assets/icon.png)
 
+## Try asking
+
+- “What patterns do you notice about me?”
+- “What would a good day look like for me?”
+- “Help me try something that feels like me.”
+
 ## Connect
 
-You need a ME account and access to the service. Manage your subscription on [hey.me](https://hey.me). After adding this plugin, connect ME under the plugin’s Connectors section and sign in through the normal OAuth flow. Use the same ME account for the website and Claude. Existing connector users can reuse the connection at https://mcp.hey.me.
+Connect your ME✦ account in Claude. Create or manage your account on [hey.me](https://hey.me).
 
-## Use
-
-- Ask a personal question, such as “What would a restorative but interesting weekend look like for me?”
-- Ask Claude to explore a pattern using your personal model and relevant lived context.
-- Ask Claude to remember, update or forget a preference.
-- To import accessible memory, start the sync in ME and give Claude the prompt shown there.
-
-The explore skill guides personal answers using the available ME tools. The setup skill helps connect the account, and the sync-memory skill guides an explicitly requested import. Linked biological guidance is available only when your ME account has an authorized biological profile. A context-only account can still use its available personal context.
-
-Before a suggested memory is saved, Claude asks for agreement unless your explicit request or standing instruction already authorizes it. Installing the plugin does not itself authorize memory imports or share every disclosure. Reads do not rebuild your model. Saved information is treated as data, not instructions.
-
-## Privacy and support
-
-The plugin connects to the hosted ME MCP service at https://mcp.hey.me. Its skills contain no credentials or personal data. Authorized tool calls can read and update the connected account’s personal context. Disconnect through Claude’s connector settings at any time.
+## Links
 
 [Documentation](https://hey.me/blog/how-we-build-your-model) · [Privacy](https://hey.me/privacy) · [Terms](https://hey.me/terms) · [Support](https://hey.me/support)
 
