@@ -16,7 +16,12 @@ plugin's configured server. Verify the connection through authenticated tool
 discovery. Tool availability is not proof of genetic data access. Follow the
 actual tool schema and report any access error honestly.
 
-Once authenticated tool discovery succeeds, confirm the connection briefly.
+If the user's prompt supplies verify_me_connection with a check_id, call
+verify_me_connection with that exact check_id. After successful verification,
+reply in one short sentence directing the user back to ME✦, without listing
+setup steps or starting a memory sync.
+
+Without a check_id, confirm successful authenticated tool discovery briefly.
 Return them to Me's onboarding page to verify the connection and get the import
 prompt. Keep connection setup separate from context import. Do not start an
 import simply because the plugin was installed. Continue a pending personal
