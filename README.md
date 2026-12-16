@@ -22,6 +22,10 @@ Connect your ME✦ account in Claude. Create or manage your account on [hey.me](
 
 [Documentation](https://hey.me/blog/how-we-build-your-model) · [Privacy](https://hey.me/privacy) · [Terms](https://hey.me/terms) · [Support](https://hey.me/support)
 
+## Notice
+
+ME✦ outputs are not professional medical advice.
+
 ## License
 
 The plugin files are licensed under [Apache 2.0](LICENSE), except for the
