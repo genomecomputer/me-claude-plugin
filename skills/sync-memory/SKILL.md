@@ -28,7 +28,9 @@ this plugin does not authorize an import.
    If final verification is requested, call sync_extraction_run with action:
    "complete" and the same sync_id. Respect Claude's approval controls throughout.
 7. Keep the full extraction out of chat. Only after the server confirms
-   full_sync_completed, reply with its exact success sentence and nothing else.
-   Do not list personal topics or excluded/skipped details. If interrupted,
-   preserve progress and follow the server's continuation instructions without
-   claiming completion. Explain actual failures briefly.
+   full_sync_completed, normally reply with its exact success sentence without
+   listing personal topics. If the user asks what was or wasn't transferred,
+   summarize what you actually transferred, what you skipped or excluded, and
+   any limits on what you could access. If interrupted, preserve progress and
+   follow the server's continuation instructions without claiming completion.
+   Explain actual failures briefly.
