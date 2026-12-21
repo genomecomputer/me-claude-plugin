@@ -6,7 +6,7 @@ ME✦ is your own personal model. It learns how you think, how you’re built, a
 
 Connecting ME✦ gives Claude a deeper understanding of you, making its answers more personal, relevant and useful. You own your model, control what’s shared and can disconnect at any time.
 
-![ME icon](assets/icon.png)
+![ME icon](.claude-plugin/icon.png)
 
 ## Try asking
 
